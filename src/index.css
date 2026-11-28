@@ -1,0 +1,162 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: #0f1d40;
+    background-color: #f8faff;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom sleek scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(29, 78, 216, 0.16);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(29, 78, 216, 0.3);
+}
+
+/* Markdown prose formatting inside Franca bubbles */
+.franca-prose {
+  font-size: 0.9375rem;
+  line-height: 1.65;
+  color: #162447;
+}
+
+.franca-prose p + p {
+  margin-top: 0.75rem;
+}
+
+.franca-prose h1,
+.franca-prose h2,
+.franca-prose h3 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  color: #0f1d40;
+  margin-top: 1.1rem;
+  margin-bottom: 0.45rem;
+}
+
+.franca-prose h1 { font-size: 1.2rem; }
+.franca-prose h2 { font-size: 1.075rem; }
+.franca-prose h3 { font-size: 1rem; }
+
+.franca-prose ul,
+.franca-prose ol {
+  margin-top: 0.5rem;
+  margin-bottom: 0.65rem;
+  padding-left: 1.35rem;
+}
+
+.franca-prose ul {
+  list-style-type: disc;
+}
+
+.franca-prose ol {
+  list-style-type: decimal;
+}
+
+.franca-prose li + li {
+  margin-top: 0.25rem;
+}
+
+.franca-prose strong {
+  font-weight: 600;
+  color: #0f1d40;
+}
+
+.franca-prose code {
+  font-family: var(--font-mono);
+  font-size: 0.84em;
+  background-color: #eef3ff;
+  color: #1e40af;
+  padding: 0.15rem 0.38rem;
+  border-radius: 0.375rem;
+  border: 1px solid #dbe5ff;
+}
+
+.franca-prose pre {
+  margin-top: 0.75rem;
+  margin-bottom: 0.75rem;
+  padding: 0.9rem 1rem;
+  border-radius: 0.75rem;
+  background-color: #0f1d40;
+  color: #f8faff;
+  overflow-x: auto;
+  font-family: var(--font-mono);
+  font-size: 0.825rem;
+  line-height: 1.55;
+}
+
+.franca-prose pre code {
+  background: transparent;
+  color: inherit;
+  border: none;
+  padding: 0;
+}
+
+.franca-prose blockquote {
+  margin: 0.75rem 0;
+  padding: 0.5rem 0.9rem;
+  border-radius: 0.5rem;
+  background-color: #f3efff;
+  color: #4c1d95;
+}
+
+.franca-prose a {
+  color: #1d4ed8;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.franca-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.75rem 0;
+  font-size: 0.875rem;
+}
+
+.franca-prose th,
+.franca-prose td {
+  border: 1px solid #dbe5ff;
+  padding: 0.45rem 0.7rem;
+  text-align: left;
+}
+
+.franca-prose th {
+  background-color: #eef3ff;
+  font-weight: 600;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

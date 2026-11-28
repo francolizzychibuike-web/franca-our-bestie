@@ -1,0 +1,6 @@
+{
+  "name": "FRANCA — OUR AI BESTIE",
+  "description": "Your Intelligent Digital Bestie — a futuristic AI companion for text conversations, real-time voice chat, and voice notes.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
